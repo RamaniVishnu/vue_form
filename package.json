@@ -1,0 +1,32 @@
+{
+  "name": "custom-form",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cy:open": "cypress open --e2e --browser chrome",
+    "cy:run": "cypress run --e2e --browser chrome",
+    "cy:headed": "cypress run --e2e --browser chrome --headed",
+    "test:e2e": "start-server-and-test dev http://localhost:5173 cy:headed",
+    "test:e2e:open": "start-server-and-test dev http://localhost:5173 cy:open",
+    "test:e2e:ci": "start-server-and-test dev http://localhost:5173 cy:run"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/devtools": "^0.8.3",
+    "@vitejs/devtools-rolldown": "^0.8.3",
+    "@vitejs/devtools-vite": "^0.8.3",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "cypress": "^16.5.0",
+    "sass": "^1.108.2",
+    "start-server-and-test": "^3.0.13",
+    "vite": "^8.4.0",
+    "vuex": "^4.1.0"
+  }
+}

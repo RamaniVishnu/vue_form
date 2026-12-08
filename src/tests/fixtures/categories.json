@@ -1,0 +1,17 @@
+[
+  {
+    "slug": "beauty",
+    "name": "Beauty",
+    "url": "https://dummyjson.com/products/category/beauty"
+  },
+  {
+    "slug": "furniture",
+    "name": "Furniture",
+    "url": "https://dummyjson.com/products/category/furniture"
+  },
+  {
+    "slug": "mobile-accessories",
+    "name": "Mobile Accessories",
+    "url": "https://dummyjson.com/products/category/mobile-accessories"
+  }
+]

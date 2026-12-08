@@ -1,0 +1,12 @@
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@example.com",
+  "phone": "+919876543210",
+  "dateOfBirth": "2000-05-15",
+  "category": "Furniture",
+  "modelNumber": "AB1234/01",
+  "boughtFrom": "inStore",
+  "storeName": "ABC Store",
+  "sendTips": true
+}
